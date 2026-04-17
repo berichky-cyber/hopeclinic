@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+
+# Build / cache
+.turbo/
+*.tsbuildinfo
+
+# Env
+.env
+.env*.local
+
+# Debug / OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# WordPress theme dev deps (optional: remove next line if you commit theme node_modules)
+wordpress/**/node_modules/
+
+# Vercel
+.vercel
